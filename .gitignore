@@ -1,0 +1,20 @@
+/target
+**/node_modules
+**/dist
+/app/src-tauri/gen
+/app/src-tauri/target
+/extension/build
+/packaging/out
+*.aiopart
+.DS_Store
+Thumbs.db
+/.vite
+*.log
+!docs/research/**/*.log
+/dist-release
+/app/src-tauri/binaries
+
+
+# Signing keys never belong in the repo (extension dev key, updater key)
+*.pem
+*.key

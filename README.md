@@ -92,9 +92,11 @@ queues), `crates/aiodl-video` (yt-dlp/ffmpeg), `crates/aiodl-torrent`, `crates/a
 [ARCHITECTURE.md](ARCHITECTURE.md). Version numbers and `#issue` references in code comments from
 before 1.0.0 refer to the upstream Prism project.
 
-## Credits and license
+## Credits
 
-MIT, see [LICENSE](LICENSE). AIO Downloader is based on
-[Prism](https://github.com/FortoGraphy/prism-download-manager) by Jan Sechovec and the Prism
-contributors, used under the MIT License. Third-party components and their licenses:
-[THIRD_PARTY.md](THIRD_PARTY.md).
+AIO Downloader is built on [Prism](https://github.com/FortoGraphy/prism-download-manager)
+by Jan Sechovec. Thank you for making it open source.
+
+## License
+
+[MIT](LICENSE)

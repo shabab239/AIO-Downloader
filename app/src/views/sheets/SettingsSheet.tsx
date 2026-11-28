@@ -1082,7 +1082,7 @@ function About() {
       </button>
       <p className="t-small text-tertiary">
         <button type="button" className="linkbtn" onClick={() => void openUrl(UPSTREAM_URL)}>
-          {t("Based on Prism by Jan Sechovec, used under the MIT License.")}
+          {t("Built on Prism by Jan Sechovec. Thank you for making it open source.")}
         </button>
       </p>
       <p className="t-small text-tertiary">{t("Inter and JetBrains Mono are used under the SIL Open Font License. yt-dlp, ffmpeg and librqbit are separate projects under their own licenses.")}</p>
